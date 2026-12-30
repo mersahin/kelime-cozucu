@@ -1,6 +1,6 @@
-code=13
-name=1.12
-file=KelimeCozucu-1.12.apk
-size=274839
-sha256=6c66d25c6020789aed680ba39bdb6edd9e166a9f1ba96757896d98f5857c7aa7
-notes=Lisans ekranı, en fazla 20 oyun, 12 saatlik oyunlar
+code=14
+name=1.13
+file=KelimeCozucu-1.13.apk
+size=278335
+sha256=dda8ae9f4eb82dd77e3f8c8933068515b49aede27b783ccf1630fcbc2f51575a
+notes=Beklerken 5'lik hızlı oyun oynar
