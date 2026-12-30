@@ -4,7 +4,7 @@ Android için kelime oyunu yardımcısı. Ekrandaki tahtayı okur, en yüksek pu
 
 ## Kurulum
 
-1. [Son sürümü indirin](https://github.com/mersahin/kelime-cozucu/raw/main/KelimeCozucu-1.15.apk) ve kurun. Android 8 veya üstü gerekir.
+1. [Son sürümü indirin](https://github.com/mersahin/kelime-cozucu/raw/main/KelimeCozucu-1.16.apk) ve kurun. Android 8 veya üstü gerekir.
 2. Uygulamayı açın. Ekranda 8 karakterlik **cihaz kodunuz** görünür.
 3. Kodu aşağıdaki adrese gönderin, size özel lisans anahtarını alın.
 4. Anahtarı uygulamaya yazın.
