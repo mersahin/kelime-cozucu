@@ -1,6 +1,6 @@
-code=17
-name=1.16
-file=KelimeCozucu-1.16.apk
-size=281635
-sha256=e958bfb4b0f10a2cdc870cb1af30bd4de44f716e100d8bd321d5b016d79d0813
-notes=Oyun davetlerini kendisi kabul eder
+code=18
+name=1.17
+file=KelimeCozucu-1.17.apk
+size=291792
+sha256=002063392413783fff98b1e0adf18217c143afcffed5bb6c949d07146db15a3d
+notes=Rakip hesabı, istatistik, hata raporu, çalışma saatleri, kelime öğrenme
