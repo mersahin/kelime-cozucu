@@ -1,6 +1,6 @@
-code=14
-name=1.13
-file=KelimeCozucu-1.13.apk
-size=278335
-sha256=dda8ae9f4eb82dd77e3f8c8933068515b49aede27b783ccf1630fcbc2f51575a
-notes=Beklerken 5'lik hızlı oyun oynar
+code=15
+name=1.14
+file=KelimeCozucu-1.14.apk
+size=278572
+sha256=b1cfd850e96bc9bc5dce4ee45dc6bd5346bc5032e2eef0411af88078c232e800
+notes=5'lik oyun bitince çıkış düzeltildi
