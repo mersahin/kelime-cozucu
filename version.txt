@@ -1,6 +1,6 @@
-code=15
-name=1.14
-file=KelimeCozucu-1.14.apk
-size=278572
-sha256=b1cfd850e96bc9bc5dce4ee45dc6bd5346bc5032e2eef0411af88078c232e800
-notes=5'lik oyun bitince çıkış düzeltildi
+code=16
+name=1.15
+file=KelimeCozucu-1.15.apk
+size=280086
+sha256=c2398471fa5c5f22628b3a9fbec1ff8f78bfc3090f1baf0c6a4e0d7e4187692f
+notes=5'lik Oyun Aç ve Bilet ile Oyna düzeltildi
