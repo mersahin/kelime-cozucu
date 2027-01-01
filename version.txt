@@ -1,6 +1,6 @@
-code=20
-name=1.19
-file=KelimeCozucu-1.19.apk
-size=297793
-sha256=fae9d73e7062418843f9654a4022a1945cbe45c039e84dda19238bb7eeb2b665
-notes=Önce Süper Lig
+code=21
+name=1.20
+file=KelimeCozucu-1.20.apk
+size=298295
+sha256=29688b3080cbdf23e361ebe1f6959931e8948a971efdfd84b8f8eb2205de027e
+notes=Listeyle ana sayfa arasında gidip gelme düzeltildi
