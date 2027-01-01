@@ -1,6 +1,6 @@
-code=21
-name=1.20
-file=KelimeCozucu-1.20.apk
-size=298295
-sha256=29688b3080cbdf23e361ebe1f6959931e8948a971efdfd84b8f8eb2205de027e
-notes=Listeyle ana sayfa arasında gidip gelme düzeltildi
+code=22
+name=1.21
+file=KelimeCozucu-1.21.apk
+size=299273
+sha256=426b5070451031c7a0a6f89023c5a0f36a764d35d012c4e7a3819f43600d2c1c
+notes=Süper Lig: bir maç sürerken ikincisi açılmaya çalışılmıyor; oyunun uyarısı tanınıyor ve süren maç listede aranıyor.
