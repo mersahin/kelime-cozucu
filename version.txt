@@ -1,6 +1,6 @@
-code=18
-name=1.17
-file=KelimeCozucu-1.17.apk
-size=291792
-sha256=002063392413783fff98b1e0adf18217c143afcffed5bb6c949d07146db15a3d
-notes=Rakip hesabı, istatistik, hata raporu, çalışma saatleri, kelime öğrenme
+code=19
+name=1.18
+file=KelimeCozucu-1.18.apk
+size=295358
+sha256=51edd8454b3356dc0a862d965f9b9693360c9b0b00647450f38a8b9d36f8c27f
+notes=12, 72 ve 5'lik ayrı ayrı açılır kapanır, öndeyken pas geçme
