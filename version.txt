@@ -1,6 +1,6 @@
-code=24
-name=1.23
-file=KelimeCozucu-1.23.apk
-size=304168
-sha256=dedd53a7905d7162ba68ed0e3b4f99f5084112e05a85b42a19ed2e507d656440
-notes=Süper Lig ve 2 dakikalık oyunlarda da fark 40'ı geçince pas geçer (ayarlanabilir).
+code=25
+name=1.24
+file=KelimeCozucu-1.24.apk
+size=305504
+sha256=db5451f8e28e96102e88cb113e074f220a8f06f5261f5a29180c2e9affd33b43
+notes=5'lik ve 2 dakikalık oyunlarda sıra rakipteyken de tahmini kelimeler ekranda kalır.
