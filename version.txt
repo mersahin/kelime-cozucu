@@ -1,6 +1,6 @@
-code=23
-name=1.22
-file=KelimeCozucu-1.22.apk
-size=303958
-sha256=4fb3546217eba6446e941530c7058150366ccbd28a85d98482defe83a1ed4bd2
-notes=Bulunan kelimeler tahtada silik, en iyisi düğmenin altında yazar. OTO'da birine dokunursan onu oynar.
+code=24
+name=1.23
+file=KelimeCozucu-1.23.apk
+size=304168
+sha256=dedd53a7905d7162ba68ed0e3b4f99f5084112e05a85b42a19ed2e507d656440
+notes=Süper Lig ve 2 dakikalık oyunlarda da fark 40'ı geçince pas geçer (ayarlanabilir).
