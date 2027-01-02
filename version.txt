@@ -1,6 +1,6 @@
-code=22
-name=1.21
-file=KelimeCozucu-1.21.apk
-size=299273
-sha256=426b5070451031c7a0a6f89023c5a0f36a764d35d012c4e7a3819f43600d2c1c
-notes=Süper Lig: bir maç sürerken ikincisi açılmaya çalışılmıyor; oyunun uyarısı tanınıyor ve süren maç listede aranıyor.
+code=23
+name=1.22
+file=KelimeCozucu-1.22.apk
+size=303958
+sha256=4fb3546217eba6446e941530c7058150366ccbd28a85d98482defe83a1ed4bd2
+notes=Bulunan kelimeler tahtada silik, en iyisi düğmenin altında yazar. OTO'da birine dokunursan onu oynar.
